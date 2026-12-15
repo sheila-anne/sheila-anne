@@ -8,7 +8,7 @@ pageDescription: >
 image: /img/sheila-anne-logo.jpg
 mainpitch:
   title: Hi I'm Sheila! I am a coach, Reiki Master, international retreat leader, and founder of She Flows Collective. Every day I wake up excited to create more spaces where individuals and groups can become more resourced, resilient, and aligned in their lives. I am driven by the belief that when we feel a sense of belonging and come home to our true nature, we thrive and create positive ripple impacts in the world. I invite you to retreat with me, work with me 1:1, or join my women's wellness collective if you're local. Let's make waves together!
-  image: /img/welcome-sheila-anne-main.jpg
+  image: /img/sheila-anne-she-flows.jpg
 
 intro:
   blurbs:

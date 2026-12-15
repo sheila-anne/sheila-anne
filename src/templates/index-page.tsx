@@ -150,9 +150,9 @@ export const IndexPageTemplate = ({ frontmatter, html, posts }: PreviewTemplateP
           <ImageContainer>
             <PreviewCompatibleImage
               loading="lazy"
-              imageAlt="Sheila Anne on a brightly lit porch with a colorful rug"
+              imageAlt="Sheila smiling with a sweatshirt that reads She Flows Collective"
               imageInfo={mainpitch.image.childImageSharp.gatsbyImageData}
-              title="A warm welcome from Sheila Anne"
+              title="Sheila at one of the She Flows events"
             />
           </ImageContainer>
           <div>
