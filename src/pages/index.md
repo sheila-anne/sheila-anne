@@ -12,7 +12,7 @@ mainpitch:
 
 intro:
   blurbs:
-    - href: https://www.sheflowscollective.com/
+    - href: https://www.sheflowscollective.com
       image: /img/sheflowslogo.png
       imageAlt: She flows logo
       title: She Flows Collective
