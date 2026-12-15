@@ -6,14 +6,18 @@ bannerImageHeadline: Sheila Anne | Coaching & Wellness
 pageDescription: >
   Your corporate wellness provider in the seacoast & beyond. ICF Professional Certified Coach & Trauma Informed Coach Sheila Anne welcomes those looking to step into the best version of themselves. Are you ready to ditch expectations, realign to who you are at your core, and achieve from a place of effortless-flow? She'll help you thrive in your relationships, career, and lifestyle without stress and burnout.
 image: /img/sheila-anne-logo.jpg
-description: >
-  You've outgrown your career, relationship, or lifestyle. You're ready for something new. Take the leap!
 mainpitch:
-  title: Hi, I'm Sheila! I’m committed to helping individuals and groups to become more resourced, resilient, and effective in their lives and careers.  Through working with me, clients find they can breathe deeper, trust themselves to take action, and confidently follow their purpose. I blend mindfulness and embodiment techniques with proven coaching tools to bring you a process that's uniquely empowering. This “slow down to speed up” approach is what helps clients pause, reflect on what they truly desire, and rise into the best version of themselves.
+  title: Hi I'm Sheila! I am a coach, Reiki Master, international retreat leader, and founder of She Flows Collective. Every day I wake up excited to create more spaces where individuals and groups can become more resourced, resilient, and aligned in their lives. I am driven by the belief that when we feel a sense of belonging and come home to our true nature, we thrive and create positive ripple impacts in the world. I invite you to retreat with me, work with me 1:1, or join my women's wellness collective if you're local. Let's make waves together!
   image: /img/welcome-sheila-anne-main.jpg
 
 intro:
   blurbs:
+    - href: https://www.sheflowscollective.com/
+      image: /img/sheflowslogo.png
+      imageAlt: She flows logo
+      title: She Flows Collective
+      text: >
+        Find community, belonging, and joy on the Seacoast
     - href: /root-to-rise
       image: /img/She-flows-icon-sun-blue.png
       imageAlt: She flows sun

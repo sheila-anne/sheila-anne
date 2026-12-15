@@ -202,7 +202,6 @@ export const pageQuery = graphql`
     markdownRemark(frontmatter: { templateKey: { eq: "index-page" } }) {
       html
       frontmatter {
-        description
         bannerImage {
           publicURL
         }

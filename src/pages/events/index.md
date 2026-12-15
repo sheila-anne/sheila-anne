@@ -8,33 +8,11 @@ bannerImageHeadline: Upcoming events with Sheila Anne
 path: /events
 ---
 
-## She Flows Camp
-
-SEPTEMBER 25th - 27th 2026
-
-She Flows Collective is leaving the Seacoast for a summer-camp-vibe weekend retreat that will leave you with a full cup, restored energy, and lifelong community.
-
-[Learn more!](/she-flows-camp/)
-
-## Art of Being Retreat
-
-OCTOBER 11 - OCTOBER 17 2026
-
-Tuscany/Umbria , Italy
-
-Imagine retreating to a gorgeous old Italian estate for yoga, adventure, and spending time with women who feel like home. In this sacred container of sisterhood and Italian beauty, you’ll explore charming Tuscan towns, mindfully move your body, and reconnect with the masterpiece you’ve always been.
-
-Post-Olympics special: join by March 31st and you will receive a free Human Design session ($250 value!). Book with a friend and you each earn $100 off your entire investment.
-
-[Details and book](https://www.renaissanceroomboudoir.com/the-art-of-being-retreat/)
-
-![Tuscany 2026 retreat photo](/img/Tuscany-retreat.jpg "Join us for a dream experience in Tuscany!")
-
 ## She Flows Collective
 
 We're building a movement that connects, empowers, and celebrates women through wellness, community, and local collaboration. We believe that when women feel welcome to show up exactly as they are, we create positive waves of change. Let’s flow forward together. Based in Seacoast, NH.
 
-- [Follow for the latest events](https://www.sheflowscollective.com/)
+- [Link to website](https://www.sheflowscollective.com/)
 
 - [Instagram](https://instagram.com/sheflowscollective)
 
@@ -49,6 +27,16 @@ We can't wait to host the next group of amazing people in Costa Rica next year!
 **[Details & Sign Up](/pura-vida-retreat/)**
 
 ![Group photo from 2026](/img/cartwheel.jpg "Group photo from 2026")
+
+## Joshua Tree Yoga & Adventure Retreat
+
+FRIDAY March 23rd - MONDAY March 26th 2028
+
+Join Sarah & Sheila for a special weekend retreat! 2x vinyasa/restorative yoga classes per day, optional hikes/day trips, star gazing, epic food cooked by our private in house chef, and more. Manifest all of your wildest dreams with us in the vast beauty of the desert! This retreat is for those that identify as women.
+
+[Details & Book!](https://www.saraholesonyoga.com/joshuatree-retreat)
+
+![Joshua Tree 2026 retreat photo](/img/joshua-tree-2026-retreat.jpg "Imagine relaxing by the fire in Joshua Tree with us!")
 
 ## Yoga
 
