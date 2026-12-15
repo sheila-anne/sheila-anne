@@ -55,7 +55,6 @@ const BlogPost = ({ data, location }) => {
     <Layout location={location}>
       <SEO
         description={post.frontmatter.description}
-        isPreview={false}
         image={post.frontmatter.ogImage?.publicURL}
         imageAlt={post.frontmatter.title}
         location={location}

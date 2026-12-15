@@ -166,9 +166,9 @@ const getNavLinkItems = (
       title: "Life coaching help from Sheila Anne",
     },
     {
-      to: "/writing-desk/",
-      text: "Blog",
-      title: "Writing samples from Sheila Anne",
+      to: "https://www.sheflowscollective.com/",
+      text: "She Flows Collective",
+      title: "Women's wellness collective on the Seacoast",
     },
     { to: "/events/", text: "Retreats", title: "Upcoming events & retreats with Sheila Anne" },
     { to: "/corporate-wellness/", text: "Corporate Wellness", title: "Corporate Wellness offerings" },

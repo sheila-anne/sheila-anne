@@ -5,7 +5,6 @@ type SEOProps = {
   description: string;
   image?: string;
   imageAlt?: string;
-  isPreview?: boolean;
   location: Location;
   title: string;
   type?: "article" | "website";
@@ -28,10 +27,7 @@ const siteQuery = graphql`
   }
 `;
 
-export const SEO = ({ description, image, imageAlt, isPreview, location, title, type }: SEOProps) => {
-  if (isPreview) {
-    return null;
-  }
+export const SEO = ({ description, image, imageAlt, location, title, type }: SEOProps) => {
   const { backupImage, site } = useStaticQuery(siteQuery);
   const ogImage = !!image ? image : site.siteMetadata.siteUrl + backupImage.publicURL;
   const pathname = location && location.pathname;
